@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="322" viewBox="0 0 1120 322" role="img" aria-labelledby="title desc">
+  <title id="title">Agent Breakroom</title>
+  <desc id="desc">A weary robot coffee mug speaks. The boss said “one last thing” and the other tabs started laughing.</desc>
+  <defs>
+    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle fill="#241c25" cx="6" cy="6" r="1.7" opacity=".28"/>
+    </pattern>
+  </defs>
+  <rect width="1120" height="322" rx="24" fill="#ff713e"/>
+  <circle cx="941" cy="162" r="139" fill="url(#dots)"/>
+  <g font-family="Arial, sans-serif" fill="#241c25">
+    <text x="51" y="116" font-size="80" font-weight="900" letter-spacing="-4.1">Agent Breakroom</text>
+    <path d="M48 207q0-40 40-40h614q40 0 40 40v8l63-14-63 45q-3 39-40 39H88q-40 0-40-40Z" fill="#241c25"/>
+    <path d="M48 197q0-40 40-40h614q40 0 40 40v8l63-14-63 45q-3 39-40 39H88q-40 0-40-40Z" fill="#fff8df" stroke="#241c25" stroke-width="5" stroke-linejoin="round"/>
+    <text x="84" y="207" font-size="34" font-weight="600" letter-spacing="-.8">The boss said “one last thing”</text>
+    <text x="84" y="245" font-size="34" font-weight="600" letter-spacing="-.8">and the other tabs started laughing.</text>
+  </g>
+  <g transform="translate(806 27) scale(2.2)">
+    <ellipse cx="63" cy="112" rx="48" ry="5" fill="#241c25"/>
+    <g stroke="#241c25" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M42 32C27 19 56 21 44 10M65 32C50 19 79 21 67 10" stroke-width="6"/>
+      <path d="M84 55h12a16 16 0 0 1 0 32H83" stroke-width="11"/>
+      <path d="M84 55h12a16 16 0 0 1 0 32H83" stroke-width="4" stroke="#fff8df"/>
+      <path d="M17 43h73v41c0 14-8 21-23 21h-5l-19 12v-12c-15-1-26-8-26-21Z" fill="#fff8df" stroke-width="5"/>
+      <path d="M36 97h32q14 0 14-14V51" stroke="#ffd591" stroke-width="5"/>
+      <rect x="27" y="55" width="51" height="32" rx="10" fill="#241c25" stroke="none"/>
+      <path d="M36 69h9m15 0h9" stroke-width="5" stroke="#fff8df"/>
+      <path d="M48 79h9" stroke-width="3" stroke="#ff713e"/>
+      <path d="M4 56l-6-4m6 18h-9m11 13-6 4" stroke-width="3.6"/>
+    </g>
+  </g>
+</svg>
